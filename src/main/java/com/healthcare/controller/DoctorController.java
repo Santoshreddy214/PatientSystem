@@ -84,7 +84,6 @@ public class DoctorController {
         prescription.setDoctor(doctor);
     		prescriptionService.savePrescription(prescription);
     		
-    		//emailService.sendEmail("santoshreddy1413@gmail.com", "Demo", "Hello this for testing", null);
     		sendEmail(prescription);
     		
     		return "redirect:/doctor/dashboard";

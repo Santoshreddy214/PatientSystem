@@ -16,20 +16,11 @@ import jakarta.servlet.http.HttpSession;
 @Controller
 public class LoginController {
 	
-	static {
-		System.out.println("STATIC BLOCK ");
-	}
-	
-	{
-		System.out.println("INSTANCE BLOCK");
-	}
-	
 	@Autowired
 	private UserService userService;
 	
 	@GetMapping("/")
 	public String showLoginPage(Model model) {
-		System.out.println("__________________HELLO___________________");
 		model.addAttribute("user",new User());
 		return "login";
 	}

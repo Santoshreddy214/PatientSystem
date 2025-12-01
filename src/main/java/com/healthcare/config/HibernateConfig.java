@@ -30,7 +30,7 @@ public class HibernateConfig {
 		ds.setDriverClassName("com.mysql.cj.jdbc.Driver");
 		ds.setUrl("jdbc:mysql://localhost:3306/PatientsManagementSystem_db");
 		ds.setUsername("root");
-		ds.setPassword("santosh@123");
+		ds.setPassword("password");
 		return ds;
 	}
 	

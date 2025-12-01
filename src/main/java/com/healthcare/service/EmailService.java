@@ -19,7 +19,7 @@ public class EmailService {
 	private JavaMailSender mailSender;
 	
 	public void sendEmail(String to, String subject, String body, List<File>attachments) {
-		System.out.println("Email service called");
+		//System.out.println("Email service called");
 		
 		try {
 			MimeMessage message=mailSender.createMimeMessage();
